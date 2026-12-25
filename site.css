@@ -21,3 +21,5 @@ footer{padding-top:56px;padding-bottom:50px;color:var(--mut);font-size:15px}foot
 .doc{max-width:760px;padding-bottom:60px}.doc h2{font-size:24px;margin:30px 0 8px}.doc p,.doc li{color:#cdd6ef}
 @media(max-width:760px){.pair,.pair.flip,.band ol,.more{grid-template-columns:1fr}.pair{gap:18px}.pair.flip>div{order:0}.top nav{gap:15px;font-size:16px}.screen{border-width:7px;border-radius:16px}.ctl>div{align-items:flex-start;flex-direction:column;gap:6px}input[type=range]{width:100%;max-width:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@font-face{font-family:Exo;font-weight:700;src:url(fonts/exo.woff2)}
+@font-face{font-family:ExoI;font-weight:700;src:url(fonts/exo-i.woff2)}
