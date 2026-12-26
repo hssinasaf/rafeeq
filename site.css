@@ -23,3 +23,6 @@ footer{padding-top:56px;padding-bottom:50px;color:var(--mut);font-size:15px}foot
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @font-face{font-family:Exo;font-weight:700;src:url(fonts/exo.woff2)}
 @font-face{font-family:ExoI;font-weight:700;src:url(fonts/exo-i.woff2)}
+
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 18px}.trio img{width:100%;height:auto;border-radius:14px}@media(max-width:700px){.trio{grid-template-columns:1fr}}
+#features .note{color:var(--mut);font-size:16px;margin-bottom:44px}
